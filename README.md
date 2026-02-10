@@ -1,18 +1,24 @@
-# python-basics
-My learning journey with Python fundamentals.
+# Hi, I'm Hapistello 👋
 
+I'm a high school student learning programming and building my path as a developer.
 
-# Python Basics 🐍
+## 🧠 Interests
+- Python development
+- Automation and productivity tools
+- Data and logic-based systems
+- Object-Oriented Programming
 
-This repository contains my practice and projects while learning Python.
+## 🚀 Currently Learning
+- Python fundamentals
+- Git & GitHub workflow
+- Web development basics (Flask + HTML)
 
-## Topics
-- Variables and operators
-- Loops and functions
-- Lists, tuples, sets, dictionaries
-- Object-Oriented Programming (OOP)
+## 📌 Goals
+- Build real projects and improve every day  
+- Create a strong portfolio for future opportunities  
+- Learn deeply, not just superficially
 
-## Goal
-Build a strong foundation to create real projects in the future.
+## ⚔️ Projects coming soon
+I'm starting to publish my practice projects here on GitHub.
 
-🚀 Learning step by step.
+📫 Contact: *(add later)*
