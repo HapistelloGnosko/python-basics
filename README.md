@@ -28,16 +28,6 @@ Este repositório documenta meu aprendizado em Python — desde os conceitos bá
 | `listas` | Manipulação, métodos, compilação |
 | `dicionários` | Estrutura chave-valor, acesso e iteração |
 
----
-
-## 🔰 Como usar
-
-```bash
-git clone https://github.com/HapistelloGnosko/python-basics.git
-cd python-basics
-python nome_do_arquivo.py
-```
-
 <div align="center">
 
 [![Perfil](https://img.shields.io/badge/Ver%20perfil-0f3638?style=for-the-badge&logo=github&logoColor=4f98a3)](https://github.com/HapistelloGnosko)
