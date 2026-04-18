@@ -38,19 +38,7 @@ cd python-basics
 python nome_do_arquivo.py
 ```
 
----
-
-## 💡 Filosofia
-
-> *"Entender profundamente um conceito simples é mais valioso do que conhecer superficialmente cem."*
->
-> — Gnosko
-
----
-
 <div align="center">
-
-Feito com ❤️ e curiosidade em **Anápolis, Brasil**
 
 [![Perfil](https://img.shields.io/badge/Ver%20perfil-0f3638?style=for-the-badge&logo=github&logoColor=4f98a3)](https://github.com/HapistelloGnosko)
 
