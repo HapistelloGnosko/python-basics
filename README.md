@@ -1,24 +1,57 @@
-# Hi, I'm Hapistello 👋
+<div align="center">
 
-I'm a high school student learning programming and building my path as a developer.
+# 🐍 python-basics
 
-## 🧠 Interests
-- Python development
-- Automation and productivity tools
-- Data and logic-based systems
-- Object-Oriented Programming
+![Python](https://img.shields.io/badge/Python-0f3638?style=for-the-badge&logo=python&logoColor=4f98a3)
+![Status](https://img.shields.io/badge/Status-Em%20progresso-4f98a3?style=for-the-badge)
 
-## 🚀 Currently Learning
-- Python fundamentals
-- Git & GitHub workflow
-- Web development basics (Flask + HTML)
+*Minha jornada de aprendizado com os fundamentos de Python.*
 
-## 📌 Goals
-- Build real projects and improve every day  
-- Create a strong portfolio for future opportunities  
-- Learn deeply, not just superficially
+</div>
 
-## ⚔️ Projects coming soon
-I'm starting to publish my practice projects here on GitHub.
+---
 
-📫 Contact: *(add later)*
+## 🎯 Objetivo
+
+Este repositório documenta meu aprendizado em Python — desde os conceitos básicos até os fundamentos de programação orientada a objetos, lógica e automação.
+
+---
+
+## 📂 Conteúdo
+
+| Tópico | Descrição |
+|---|---|
+| `variáveis` | Tipos de dados, atribuição, nomeação |
+| `condições` | `if`, `elif`, `else`, operadores lógicos |
+| `loops` | `for`, `while`, `break`, `continue` |
+| `funções` | Definição, parâmetros, retorno |
+| `listas` | Manipulação, métodos, compilação |
+| `dicionários` | Estrutura chave-valor, acesso e iteração |
+
+---
+
+## 🔰 Como usar
+
+```bash
+git clone https://github.com/HapistelloGnosko/python-basics.git
+cd python-basics
+python nome_do_arquivo.py
+```
+
+---
+
+## 💡 Filosofia
+
+> *"Entender profundamente um conceito simples é mais valioso do que conhecer superficialmente cem."*
+>
+> — Gnosko
+
+---
+
+<div align="center">
+
+Feito com ❤️ e curiosidade em **Anápolis, Brasil**
+
+[![Perfil](https://img.shields.io/badge/Ver%20perfil-0f3638?style=for-the-badge&logo=github&logoColor=4f98a3)](https://github.com/HapistelloGnosko)
+
+</div>
