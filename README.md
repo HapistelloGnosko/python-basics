@@ -1,35 +1,35 @@
 <div align="center">
 
-# 🐍 python-basics
+# python-basics
 
-![Python](https://img.shields.io/badge/Python-0f3638?style=for-the-badge&logo=python&logoColor=4f98a3)
-![Status](https://img.shields.io/badge/Status-Em%20progresso-4f98a3?style=for-the-badge)
-
-*Minha jornada de aprendizado com os fundamentos de Python.*
+`by Hapistello Gnosko`
 
 </div>
 
 ---
 
-## 🎯 Objetivo
-
-Este repositório documenta meu aprendizado em Python — desde os conceitos básicos até os fundamentos de programação orientada a objetos, lógica e automação.
+Documentação do meu aprendizado estruturado em Python — fundamentos, lógica e OOP. Base sobre a qual todos os projetos do portfólio são construídos.
 
 ---
 
-## 📂 Conteúdo
+## `// tech`
 
-| Tópico | Descrição |
+![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=6A0DAD)
+
+---
+
+## `// topics`
+
+| tópico | conteúdo |
 |---|---|
-| `variáveis` | Tipos de dados, atribuição, nomeação |
-| `condições` | `if`, `elif`, `else`, operadores lógicos |
+| `variáveis` | tipos, atribuição, escopo |
+| `condições` | `if / elif / else`, operadores lógicos |
 | `loops` | `for`, `while`, `break`, `continue` |
-| `funções` | Definição, parâmetros, retorno |
-| `listas` | Manipulação, métodos, compilação |
-| `dicionários` | Estrutura chave-valor, acesso e iteração |
+| `funções` | definição, parâmetros, retorno, docstrings |
+| `listas` | manipulação, métodos, list comprehension |
+| `dicionários` | estrutura chave-valor, iteração |
+| `OOP` | classes, herança, encapsulamento |
 
-<div align="center">
+---
 
-[![Perfil](https://img.shields.io/badge/Ver%20perfil-0f3638?style=for-the-badge&logo=github&logoColor=4f98a3)](https://github.com/HapistelloGnosko)
-
-</div>
+<sub>Hapistello Gnosko · Anápolis, Brasil</sub>
